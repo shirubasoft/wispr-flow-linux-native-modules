@@ -1,5 +1,14 @@
 # wispr-flow-linux-native-modules
 
+> [!IMPORTANT]
+> **Archived.** This repo only fed the packages of
+> [`shirubasoft/wispr-flow-linux`](https://github.com/shirubasoft/wispr-flow-linux),
+> which is archived now that Wispr publishes an official Linux app:
+>
+> ```bash
+> curl -fsSL https://dl.wisprflow.com/wispr-flow/linux/install.sh | bash
+> ```
+
 > Standalone repo (`github.com/wispr-flow-linux/native-modules`), split out of the
 > `wispr-flow-linux` monorepo. `native-v*` Release assets hold prebuilt Linux
 > sqlite addons, which the main `wispr-flow-linux` package build downloads
